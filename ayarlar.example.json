@@ -1,0 +1,294 @@
+{
+  "okul_adi": "8. Sınıf LGS",
+  "sinif_adi": "8/A",
+  "lgs_tarihi": "2027-06-06 09:30",
+  "ustte_tut": false,
+  "ders_saatleri_haftaici": [
+    {
+      "baslangic": "08:30",
+      "bitis": "09:10"
+    },
+    {
+      "baslangic": "09:20",
+      "bitis": "10:00"
+    },
+    {
+      "baslangic": "10:10",
+      "bitis": "10:50"
+    },
+    {
+      "baslangic": "11:00",
+      "bitis": "11:40"
+    },
+    {
+      "baslangic": "11:50",
+      "bitis": "12:30"
+    },
+    {
+      "baslangic": "13:30",
+      "bitis": "14:10"
+    },
+    {
+      "baslangic": "14:20",
+      "bitis": "15:00"
+    }
+  ],
+  "ders_saatleri_cuma": [
+    {
+      "baslangic": "08:30",
+      "bitis": "09:10"
+    },
+    {
+      "baslangic": "09:20",
+      "bitis": "10:00"
+    },
+    {
+      "baslangic": "10:10",
+      "bitis": "10:50"
+    },
+    {
+      "baslangic": "11:00",
+      "bitis": "11:40"
+    },
+    {
+      "baslangic": "11:50",
+      "bitis": "12:30"
+    },
+    {
+      "baslangic": "13:45",
+      "bitis": "14:25"
+    },
+    {
+      "baslangic": "14:35",
+      "bitis": "15:15"
+    }
+  ],
+  "ders_programi": [
+    [
+      [
+        "Türkçe",
+        ""
+      ],
+      [
+        "Türkçe",
+        ""
+      ],
+      [
+        "Matematik",
+        ""
+      ],
+      [
+        "Matematik",
+        ""
+      ],
+      [
+        "Fen Bilimleri",
+        ""
+      ],
+      [
+        "İngilizce",
+        ""
+      ],
+      [
+        "T.C. İnkılap Tarihi",
+        ""
+      ]
+    ],
+    [
+      [
+        "Matematik",
+        ""
+      ],
+      [
+        "Matematik",
+        ""
+      ],
+      [
+        "Fen Bilimleri",
+        ""
+      ],
+      [
+        "Fen Bilimleri",
+        ""
+      ],
+      [
+        "Türkçe",
+        ""
+      ],
+      [
+        "Din Kültürü",
+        ""
+      ],
+      [
+        "Görsel Sanatlar",
+        ""
+      ]
+    ],
+    [
+      [
+        "Türkçe",
+        ""
+      ],
+      [
+        "Türkçe",
+        ""
+      ],
+      [
+        "İngilizce",
+        ""
+      ],
+      [
+        "İngilizce",
+        ""
+      ],
+      [
+        "Matematik",
+        ""
+      ],
+      [
+        "T.C. İnkılap Tarihi",
+        ""
+      ],
+      [
+        "Beden Eğitimi",
+        ""
+      ]
+    ],
+    [
+      [
+        "Fen Bilimleri",
+        ""
+      ],
+      [
+        "Fen Bilimleri",
+        ""
+      ],
+      [
+        "Matematik",
+        ""
+      ],
+      [
+        "Türkçe",
+        ""
+      ],
+      [
+        "İngilizce",
+        ""
+      ],
+      [
+        "Din Kültürü",
+        ""
+      ],
+      [
+        "Müzik",
+        ""
+      ]
+    ],
+    [
+      [
+        "Türkçe",
+        ""
+      ],
+      [
+        "T.C. İnkılap Tarihi",
+        ""
+      ],
+      [
+        "Matematik",
+        ""
+      ],
+      [
+        "Fen Bilimleri",
+        ""
+      ],
+      [
+        "İngilizce",
+        ""
+      ],
+      [
+        "Teknoloji Tasarım",
+        ""
+      ],
+      [
+        "Rehberlik",
+        ""
+      ]
+    ]
+  ],
+  "formuller": [
+    [
+      "Mat · Üslü",
+      "aᵐ·aⁿ = aᵐ⁺ⁿ  |  aᵐ/aⁿ = aᵐ⁻ⁿ  |  (aᵐ)ⁿ = aᵐ·ⁿ"
+    ],
+    [
+      "Mat · Karekök",
+      "√(a²·b) = a√b  |  a√b·c√d = (a·c)√(b·d)"
+    ],
+    [
+      "Mat · Özdeşlik",
+      "(a±b)² = a² ± 2ab + b²"
+    ],
+    [
+      "Mat · İki Kare Farkı",
+      "a² − b² = (a − b)(a + b)"
+    ],
+    [
+      "Mat · Eğim",
+      "m = Dikey Uzunluk / Yatay Uzunluk"
+    ],
+    [
+      "Mat · Pisagor",
+      "Dik üçgen hipotenüs: a² + b² = c²"
+    ],
+    [
+      "Mat · Olasılık",
+      "P(A) = İstenen / Tüm Olası Durumlar"
+    ],
+    [
+      "Mat · Silindir",
+      "Alan = 2πr² + 2πrh  |  Hacim = πr²h"
+    ],
+    [
+      "Fen · Katı Basıncı",
+      "P = G / S  (Ağırlık ↑ artar, alan ↑ azalır)"
+    ],
+    [
+      "Fen · Sıvı Basıncı",
+      "P = h · d · g  (Derinlik ve yoğunluk)"
+    ],
+    [
+      "Fen · DNA",
+      "A = T (2'li bağ)  |  G = C (3'lü bağ)"
+    ],
+    [
+      "Fen · Basit Makine",
+      "Kuvvet × Kuvvet Kolu = Yük × Yük Kolu"
+    ],
+    [
+      "Fen · Asit / Baz",
+      "0–7 Asit (Kırmızı)  |  7–14 Baz (Mavi)"
+    ],
+    [
+      "Fen · Isı",
+      "Q = m · c · ΔT"
+    ],
+    [
+      "Türkçe · Fiilimsi",
+      "İsim: -ma,-ış,-mak | Sıfat: -an,-ası,-mez,-ar,-dik,-ecek,-miş"
+    ],
+    [
+      "İngilizce · LGS",
+      "Prefer V-ing to V-ing | Would rather V1 than V1"
+    ]
+  ],
+  "motivasyonlar": [
+    "Her gün çözülen düzenli sorular, sınav günü en büyük özgüvenindir.",
+    "Başarı tek büyük adımdan değil, her gün atılan küçük adımlardan doğar.",
+    "Yapamadığın her soru, sınavda doğru yapacağın yeni bir fırsattır.",
+    "Bugün zor gelen konu, yarın en hızlı çözdüğün soru olacak.",
+    "Odaklan, planla, uygula: LGS bir hız değil, istikrar yarışıdır.",
+    "Hata yapmaktan korkma; nedenini öğrenmeden geçmekten kork.",
+    "Bir saatlik verimli çalışma, saatlerce dağılmış dikkatten değerlidir.",
+    "Küçük ilerlemeler bile ilerlemedir. İstikrarını bozmadan devam et."
+  ]
+}

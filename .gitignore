@@ -1,0 +1,15 @@
+# Kişisel okul/sınıf ayarları (repoya gönderilmez)
+ayarlar.json
+ayarlar_8a.json
+pardus/ayarlar.json
+windows/ayarlar.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
